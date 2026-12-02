@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>דיבורית Q8 – הנגן שלך כדיבורית חכמה לטלפון הכשר</title>
+<meta name="description" content="אפליקציית אנדרואיד שהופכת נגן Android 13 לדיבורית Bluetooth חכמה לטלפון כשר Q8: חיוג, מענה, אנשי קשר ושיחות אחרונות – כמו שעון חכם.">
+<meta property="og:title" content="דיבורית Q8">
+<meta property="og:description" content="הופכים נגן Android 13 לדיבורית חכמה לטלפון הכשר Q8">
+<meta property="og:image" content="screenshots/1-dialer.png">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24'%3E%3Crect width='24' height='24' rx='6' fill='%231FA855'/%3E%3Cpath fill='white' transform='translate(4 4) scale(.66)' d='M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z'/%3E%3C/svg%3E">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap nav-in">
+    <a href="#top" class="brand"><span class="logo">📞</span> דיבורית Q8</a>
+    <button class="menu-btn" aria-label="תפריט" onclick="document.body.classList.toggle('menu-open')">☰</button>
+    <nav>
+      <a href="#features">תכונות</a>
+      <a href="#screens">צילומי מסך</a>
+      <a href="#download">הורדה</a>
+      <a href="#guide">הוראות הפעלה</a>
+      <a href="#modes">מצבי עבודה</a>
+      <a href="#root">רוט ומודול Magisk</a>
+      <a href="#faq">שאלות נפוצות</a>
+    </nav>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="wrap hero-in">
+    <div class="hero-text">
+      <span class="badge">גרסה __VERSION__ • עודכן __DATE__</span>
+      <h1>הנגן שלך הופך<br><span class="hl">לדיבורית חכמה</span><br>לטלפון הכשר Q8</h1>
+      <p class="lead">
+        אפליקציה לנגני Android 13 שמתחברת לטלפון Q8 דרך Bluetooth ומאפשרת לחייג, לענות, לנתק,
+        לראות מי מתקשר, לעיין בשיחות האחרונות ובאנשי הקשר – בדיוק כמו בשעון חכם.
+      </p>
+      <div class="cta">
+        <a class="btn btn-green" href="https://github.com/shlomoraviv/q8-handsfree/releases/latest/download/Q8Handsfree.apk">
+          <span class="ic">⬇️</span><span><b>הורדת האפליקציה</b><small>Q8Handsfree.apk</small></span>
+        </a>
+        <a class="btn btn-orange" href="https://github.com/shlomoraviv/q8-handsfree/releases/latest/download/Q8Handsfree-Magisk.zip">
+          <span class="ic">🧩</span><span><b>מודול Magisk</b><small>לנגן עם רוט • שמע מלא</small></span>
+        </a>
+      </div>
+      <p class="mini">חינם • ללא פרסומות • ללא אינטרנט • קוד פתוח</p>
+    </div>
+    <div class="hero-phone">
+      <div class="phone"><img src="screenshots/1-dialer.png" alt="מסך החייגן" onerror="this.closest('.hero-phone').classList.add('noimg')"></div>
+    </div>
+  </div>
+</section>
+
+<section id="features" class="sec">
+  <div class="wrap">
+    <h2>מה האפליקציה יודעת לעשות</h2>
+    <div class="grid">
+      <div class="card"><div class="fi">📞</div><h3>חיוג ומענה מהנגן</h3><p>חייגן עם כפתורים גדולים, מענה ודחייה של שיחות נכנסות וניתוק בלחיצה אחת.</p></div>
+      <div class="card"><div class="fi">🔔</div><h3>מסך שיחה נכנסת</h3><p>כשמישהו מתקשר הנגן מצלצל, רוטט ומציג את שם המתקשר – גם כשהמסך נעול.</p></div>
+      <div class="card"><div class="fi">🕘</div><h3>שיחות אחרונות</h3><p>יומן שיחות נכנסות, יוצאות ושלא נענו, מסונכרן מהטלפון. לחיצה על שיחה – וחוזרים אליה.</p></div>
+      <div class="card"><div class="fi">👤</div><h3>אנשי קשר</h3><p>אנשי הקשר מהטלפון (וגם מכרטיס ה-SIM) עם חיפוש מהיר לפי שם או מספר.</p></div>
+      <div class="card"><div class="fi">🔗</div><h3>חיבור אוטומטי ויציב</h3><p>מתחבר מחדש לבד כשהטלפון חוזר לטווח, כשה-Bluetooth נדלק ואחרי הפעלה מחדש של הנגן.</p></div>
+      <div class="card"><div class="fi">🔊</div><h3>דיבור דרך הנגן</h3><p>בנגנים שתומכים בכך (או עם רוט) – הדיבור עובר דרך הרמקול והמיקרופון של הנגן, כולל מעבר שמע בין הנגן לטלפון.</p></div>
+      <div class="card"><div class="fi">🎛️</div><h3>שליטה בזמן שיחה</h3><p>עוצמת שמע, מקלדת צלילים (לתפריטים קוליים), מענה לשיחה ממתינה ושעון שיחה.</p></div>
+      <div class="card"><div class="fi">🇮🇱</div><h3>פשוט ובעברית</h3><p>ממשק נקי בעברית מלאה, אותיות גדולות ו-4 מסכים בלבד. מתאים לכל משתמש.</p></div>
+      <div class="card"><div class="fi">🔒</div><h3>פרטיות מלאה</h3><p>ללא הרשאת אינטרנט וללא איסוף מידע. אנשי הקשר נשמרים רק על הנגן.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="screens" class="sec alt">
+  <div class="wrap">
+    <h2>צילומי מסך</h2>
+    <p class="sub">צילומים אמיתיים מהאפליקציה (נוצרים אוטומטית בכל גרסה, עם נתוני דוגמה).</p>
+    <div class="shots">
+      <figure><div class="phone sm"><img src="screenshots/1-dialer.png" alt="חייגן" loading="lazy"></div><figcaption>חייגן</figcaption></figure>
+      <figure><div class="phone sm"><img src="screenshots/5-incoming.png" alt="שיחה נכנסת" loading="lazy"></div><figcaption>שיחה נכנסת</figcaption></figure>
+      <figure><div class="phone sm"><img src="screenshots/6-active.png" alt="בשיחה" loading="lazy"></div><figcaption>בזמן שיחה</figcaption></figure>
+      <figure><div class="phone sm"><img src="screenshots/2-recents.png" alt="שיחות אחרונות" loading="lazy"></div><figcaption>שיחות אחרונות</figcaption></figure>
+      <figure><div class="phone sm"><img src="screenshots/3-contacts.png" alt="אנשי קשר" loading="lazy"></div><figcaption>אנשי קשר</figcaption></figure>
+      <figure><div class="phone sm"><img src="screenshots/4-settings.png" alt="הגדרות" loading="lazy"></div><figcaption>הגדרות ואבחון</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div class="wrap">
+    <h2>איך זה עובד?</h2>
+    <div class="flow">
+      <div class="node"><div class="big">📱</div><b>טלפון Q8</b><span>נשאר בכיס / בתיק</span></div>
+      <div class="arrow"><span>Bluetooth</span><i>⇄</i><small>שיחות • זיהוי מתקשר • אנשי קשר • יומן שיחות</small></div>
+      <div class="node"><div class="big">🎵</div><b>נגן Android 13</b><span>עם אפליקציית דיבורית Q8</span></div>
+    </div>
+    <p class="sub center">האפליקציה משתמשת בפרוטוקולים התקניים של דיבוריות (HFP) ושל ספר טלפונים (PBAP) –
+      אותם פרוטוקולים שבהם משתמשת דיבורית רכב. לא צריך להתקין שום דבר על הטלפון.</p>
+  </div>
+</section>
+
+<section id="download" class="sec alt">
+  <div class="wrap">
+    <h2>הורדה</h2>
+    <div class="dl-grid">
+      <div class="dl-card">
+        <div class="dl-ic">📦</div>
+        <h3>אפליקציית דיבורית Q8</h3>
+        <p>קובץ התקנה לנגן. מתאים לכל נגן Android 8 ומעלה, מותאם במיוחד ל-Android 13.</p>
+        <ul>
+          <li>גרסה: <b>__VERSION__</b></li>
+          <li>קובץ: Q8Handsfree.apk</li>
+          <li>עובד גם בלי רוט</li>
+        </ul>
+        <a class="btn btn-green full" href="https://github.com/shlomoraviv/q8-handsfree/releases/latest/download/Q8Handsfree.apk"><span class="ic">⬇️</span><span><b>הורדת APK</b></span></a>
+      </div>
+      <div class="dl-card">
+        <div class="dl-ic">🧩</div>
+        <h3>מודול Magisk / KernelSU</h3>
+        <p>לנגנים עם רוט: מפעיל את פרופיל הדיבורית של מערכת ה-Bluetooth כדי שהדיבור יעבור דרך הנגן, ומתקין את האפליקציה כאפליקציית מערכת.</p>
+        <ul>
+          <li>גרסה: <b>__VERSION__</b></li>
+          <li>קובץ: Q8Handsfree-Magisk.zip</li>
+          <li>Magisk 20.4+ / KernelSU / APatch</li>
+        </ul>
+        <a class="btn btn-orange full" href="https://github.com/shlomoraviv/q8-handsfree/releases/latest/download/Q8Handsfree-Magisk.zip"><span class="ic">⬇️</span><span><b>הורדת המודול</b></span></a>
+      </div>
+    </div>
+    <p class="sub center">
+      <a href="https://github.com/shlomoraviv/q8-handsfree/releases">כל הגרסאות</a> •
+      <a href="https://github.com/shlomoraviv/q8-handsfree">קוד המקור</a>
+    </p>
+  </div>
+</section>
+
+<section id="guide" class="sec">
+  <div class="wrap">
+    <h2>הוראות הפעלה</h2>
+
+    <div class="tabs" role="tablist">
+      <button class="tab active" data-tab="t1">1. התקנה</button>
+      <button class="tab" data-tab="t2">2. צימוד וחיבור</button>
+      <button class="tab" data-tab="t3">3. שימוש יומיומי</button>
+      <button class="tab" data-tab="t4">4. יציבות</button>
+    </div>
+
+    <div class="panel active" id="t1">
+      <ol class="steps">
+        <li><b>הורידו את האפליקציה</b> לנגן – מכפתור "הורדת APK" למעלה (פתחו את האתר בדפדפן של הנגן), או העבירו את הקובץ מהמחשב בכבל USB.</li>
+        <li><b>פתחו את הקובץ</b> Q8Handsfree.apk מתוך "הורדות" / מנהל הקבצים.</li>
+        <li>אם מופיעה הודעה <i>"מטעמי אבטחה, הטלפון לא מורשה להתקין אפליקציות ממקור זה"</i> – לחצו <b>הגדרות</b>, הפעילו <b>"התר ממקור זה"</b> וחזרו אחורה.</li>
+        <li>לחצו <b>התקן</b>, ובסיום <b>פתח</b>.</li>
+        <li>אשרו את כל ההרשאות שהאפליקציה מבקשת: <b>מכשירים בקרבת מקום</b> (Bluetooth), <b>התראות</b> ו<b>טלפון</b>.</li>
+      </ol>
+      <div class="tip">💡 עדכון לגרסה חדשה: פשוט מורידים ומתקינים את ה-APK החדש מעל הקיים – ההגדרות ואנשי הקשר נשמרים.</div>
+    </div>
+
+    <div class="panel" id="t2">
+      <ol class="steps">
+        <li>בטלפון <b>Q8</b>: הפעילו Bluetooth והגדירו אותו כ<b>גלוי</b> (נראה למכשירים אחרים).</li>
+        <li>בנגן: היכנסו ל<b>הגדרות ← מכשירים מחוברים ← צימוד מכשיר חדש</b> ובחרו את ה-Q8 מהרשימה.
+          <br><small>אפשר גם מתוך האפליקציה: הגדרות ← "פתיחת הגדרות Bluetooth".</small></li>
+        <li>ודאו שאותו קוד מופיע בשני המכשירים ולחצו <b>צימוד / אישור</b> בשניהם.
+          אם הטלפון שואל על <b>גישה לאנשי קשר ולהיסטוריית שיחות</b> – אשרו.</li>
+        <li>פתחו את <b>דיבורית Q8</b> ← לשונית <b>⚙️ הגדרות</b> ← <b>"בחירת הטלפון (Q8)"</b> ובחרו את הטלפון.</li>
+        <li>הפס העליון יהפוך ל<span class="pill green">✅ מחובר: Q8</span>. כעת אנשי הקשר והשיחות יסונכרנו אוטומטית.
+          אם בטלפון מופיעה בקשת גישה לספר הטלפונים – לחצו <b>אישור</b> (רצוי לסמן "תמיד").</li>
+      </ol>
+      <div class="tip">💡 אם הסטטוס נשאר <span class="pill orange">⏳ מתחבר…</span> – ודאו שה-Bluetooth בטלפון פועל ושהטלפון קרוב, ולחצו בהגדרות על "🔁 התחברות מחדש".</div>
+    </div>
+
+    <div class="panel" id="t3">
+      <div class="howto">
+        <div><h4>📞 לחייג</h4><p>לשונית <b>חיוג</b> ← הקישו מספר ← <b>חייג</b>. לחיצה ארוכה על 0 מוסיפה "+". לחיצה על "חייג" כשהמסך ריק מחזירה את המספר האחרון (חיוג חוזר).</p></div>
+        <div><h4>👤 להתקשר לאיש קשר</h4><p>לשונית <b>אנשי קשר</b> ← חפשו בשורת החיפוש ← לחצו על השם ← <b>חייג</b>.</p></div>
+        <div><h4>🕘 לחזור לשיחה</h4><p>לשונית <b>אחרונות</b> ← לחצו על השיחה ← <b>חייג</b>. ↙ ירוק = נכנסת, ↗ כחול = יוצאת, ✗ אדום = לא נענתה.</p></div>
+        <div><h4>🔔 לענות לשיחה</h4><p>כשמגיעה שיחה הנגן מצלצל ומוצג מסך עם השם. לחצו <b>📞 מענה</b> או <b>⛔ דחייה</b>. אפשר לענות גם מתוך ההתראה.</p></div>
+        <div><h4>📵 לנתק</h4><p>במסך השיחה לחצו <b>ניתוק</b>. אם יצאתם ממסך השיחה – לחצו על הפס הכחול למעלה כדי לחזור אליו.</p></div>
+        <div><h4>🎛️ בזמן שיחה</h4><p>🔉/🔊 – עוצמה. ⌨️ – מקלדת להקשה בתפריטים קוליים. במצב מערכת: כפתור להעברת הדיבור בין הנגן לטלפון.</p></div>
+        <div><h4>🔄 לרענן אנשי קשר</h4><p>לשונית <b>אנשי קשר</b> ← <b>סנכרון אנשי קשר ושיחות מהטלפון</b>. הסנכרון קורה גם אוטומטית בכל חיבור (פעם בכמה שעות).</p></div>
+      </div>
+    </div>
+
+    <div class="panel" id="t4">
+      <ol class="steps">
+        <li>בהגדרות האפליקציה לחצו <b>"אפשר פעולה ברקע (ללא חיסכון סוללה)"</b> ואשרו – כך מערכת הנגן לא תסגור את הדיבורית.</li>
+        <li>לחצו <b>"אפשר הקפצת מסך שיחה נכנסת"</b> והפעילו את המתג – כך מסך השיחה יקפוץ מעל כל אפליקציה.</li>
+        <li>האפליקציה עולה לבד אחרי הפעלה מחדש של הנגן ומתחברת לטלפון אוטומטית. בשורת ההתראות מופיע תמיד מצב החיבור.</li>
+        <li>אם משהו לא עובד – הגדרות ← <b>🩺 אבחון</b> מציג את מצב הנגן, החיבור והשגיאה האחרונה.</li>
+      </ol>
+    </div>
+  </div>
+</section>
+
+<section id="modes" class="sec alt">
+  <div class="wrap">
+    <h2>מצבי עבודה</h2>
+    <p class="sub">האפליקציה בוחרת אוטומטית את המצב הטוב ביותר שהנגן מאפשר. אפשר לשנות בהגדרות ← "מצב חיבור".</p>
+    <div class="table-wrap">
+    <table>
+      <thead><tr><th></th><th>🟢 מצב ישיר<br><small>ללא רוט</small></th><th>🟠 מצב מערכת<br><small>נגן תומך / רוט + מודול</small></th></tr></thead>
+      <tbody>
+        <tr><td>חיוג, מענה, דחייה, ניתוק</td><td>✅</td><td>✅</td></tr>
+        <tr><td>זיהוי מתקשר + שם מאנשי הקשר</td><td>✅</td><td>✅</td></tr>
+        <tr><td>אנשי קשר ושיחות אחרונות</td><td>✅</td><td>✅</td></tr>
+        <tr><td>קליטה וסוללה של הטלפון</td><td>✅</td><td>✅</td></tr>
+        <tr><td><b>הדיבור דרך הרמקול והמיקרופון של הנגן</b></td><td>❌ הדיבור נשאר בטלפון</td><td>✅</td></tr>
+        <tr><td>העברת דיבור בין הנגן לטלפון</td><td>—</td><td>✅</td></tr>
+        <tr><td>דרישות</td><td>כל נגן</td><td>נגן שבו מופעל פרופיל דיבורית, או רוט</td></tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="note">ℹ️ <b>למה בלי רוט הדיבור נשאר בטלפון?</b> באנדרואיד רגיל רק מערכת ה-Bluetooth עצמה רשאית להעביר את קול השיחה,
+      ובנגנים רבים פרופיל ה"דיבורית" שלה כבוי מהמפעל. במצב ישיר האפליקציה שולטת בשיחות בעצמה, אבל את הקול היא לא יכולה להעביר.
+      את פרופיל הדיבורית אפשר להדליק עם רוט, בעזרת המודול.</div>
+  </div>
+</section>
+
+<section id="root" class="sec">
+  <div class="wrap">
+    <h2>רוט ומודול Magisk – לדיבור מלא דרך הנגן</h2>
+    <p class="sub">המודול מדליק בנגן את תפקיד ה"דיבורית" של מערכת ה-Bluetooth (<code>bluetooth.profile.hfp.hf.enabled</code>) ואת לקוח ספר הטלפונים (<code>pbap.client</code>),
+      ומתקין את האפליקציה כאפליקציית מערכת עם הרשאת <code>BLUETOOTH_PRIVILEGED</code> – כך שהיא יכולה לנהל את הדיבורית ולהעביר את הקול לנגן.</p>
+
+    <div class="two">
+      <div class="box">
+        <h3>אפשרות א׳ – התקנת המודול דרך Magisk <span class="pill green">מומלץ</span></h3>
+        <ol class="steps">
+          <li>הורידו את <a href="https://github.com/shlomoraviv/q8-handsfree/releases/latest/download/Q8Handsfree-Magisk.zip">Q8Handsfree-Magisk.zip</a> לנגן.</li>
+          <li>פתחו את אפליקציית <b>Magisk</b> ← לשונית <b>מודולים (Modules)</b>.</li>
+          <li>לחצו <b>התקנה מהאחסון (Install from storage)</b> ובחרו את הקובץ.</li>
+          <li>המתינו להודעה <i>Done</i> ולחצו <b>הפעלה מחדש (Reboot)</b>.</li>
+          <li>אחרי ההפעלה מחדש פתחו את <b>דיבורית Q8</b>, בחרו את הטלפון, ובמסך האבחון ודאו ש"דיבורית מערכת" = <b>זמין ✅</b>.</li>
+          <li>נתקו ומחברו מחדש את הטלפון בהגדרות ה-Bluetooth של הנגן, כדי שיתחבר עכשיו גם כדיבורית.</li>
+        </ol>
+        <div class="tip">ב-KernelSU / APatch: לשונית Module ← Install ← בחירת הקובץ ← Reboot.</div>
+      </div>
+      <div class="box">
+        <h3>אפשרות ב׳ – מתוך האפליקציה</h3>
+        <ol class="steps">
+          <li>פתחו את <b>דיבורית Q8</b> ← <b>⚙️ הגדרות</b> ← <b>אפשרויות רוט</b>.</li>
+          <li><b>"הפעלת דיבורית מערכת (עד הפעלה מחדש)"</b> – לניסיון מהיר, בלי שינוי קבוע.</li>
+          <li><b>"התקנה קבועה (מודול Magisk + הרשאות מערכת)"</b> – יוצר את אותו מודול אוטומטית. אשרו את בקשת הרוט ואז הפעילו מחדש.</li>
+          <li>אם השיחות עדיין לא עוברות – <b>"כיבוי תפקיד AG בנגן"</b>.</li>
+        </ol>
+        <h3>הסרת המודול</h3>
+        <p>Magisk ← מודולים ← <b>Q8 Handsfree</b> ← הסרה (Remove) ← הפעלה מחדש. או מתוך האפליקציה: "הסרת המודול".</p>
+      </div>
+    </div>
+    <div class="warn">⚠️ שינויים ברמת מערכת תמיד כרוכים בסיכון מסוים. מומלץ לגבות לפני ההתקנה. אם הנגן לא עולה – הפעילו אותו ב-Safe Mode של Magisk (המודולים יכובו) והסירו את המודול.</div>
+  </div>
+</section>
+
+<section id="faq" class="sec alt">
+  <div class="wrap">
+    <h2>שאלות נפוצות ופתרון בעיות</h2>
+    <details><summary>הסטטוס נשאר "לא מחובר" / "מתחבר…"</summary>
+      <p>ודאו שהטלפון מצומד לנגן (הגדרות Bluetooth), שהוא נבחר באפליקציה, שה-Bluetooth דולק בשני המכשירים ושהם קרובים. לחצו "התחברות מחדש". אם עדיין לא – בטלו את הצימוד בשני המכשירים וצמדו מחדש.</p></details>
+    <details><summary>אנשי הקשר לא מופיעים</summary>
+      <p>בזמן הסנכרון הטלפון מציג בקשת גישה לספר הטלפונים – צריך לאשר אותה. בהגדרות ה-Bluetooth של הטלפון, תחת הנגן, ודאו ש"שיתוף אנשי קשר" מופעל. אחר כך לחצו שוב "סנכרון".</p></details>
+    <details><summary>עניתי לשיחה אבל הקול יוצא מהטלפון</summary>
+      <p>זה המצב הרגיל ב"מצב ישיר" (בלי רוט). כדי שהקול יעבור דרך הנגן צריך נגן שבו פרופיל הדיבורית פעיל, או רוט עם המודול. במצב מערכת אפשר להעביר את הקול בלחיצה על הכפתור הכחול במסך השיחה.</p></details>
+    <details><summary>מסך השיחה הנכנסת לא קופץ</summary>
+      <p>בהגדרות האפליקציה לחצו "אפשר הקפצת מסך שיחה נכנסת", וודאו שההתראות של האפליקציה מופעלות.</p></details>
+    <details><summary>האפליקציה מתנתקת אחרי זמן מה</summary>
+      <p>לחצו בהגדרות "אפשר פעולה ברקע (ללא חיסכון סוללה)". בחלק מהנגנים יש גם "מנהל משימות" או "ניקוי זיכרון" – הוסיפו שם את דיבורית Q8 לרשימת החריגים.</p></details>
+    <details><summary>האם צריך להתקין משהו על הטלפון Q8?</summary>
+      <p>לא. האפליקציה משתמשת בפרוטוקולי ה-Bluetooth הסטנדרטיים שהטלפון כבר תומך בהם (כמו דיבורית רכב).</p></details>
+    <details><summary>האם האפליקציה צריכה אינטרנט?</summary>
+      <p>לא. אין לה בכלל הרשאת אינטרנט. כל המידע נשאר על הנגן.</p></details>
+    <details><summary>האם זה עובד עם טלפונים אחרים?</summary>
+      <p>בדרך כלל כן – כל טלפון שתומך בדיבורית Bluetooth (HFP) ובשיתוף אנשי קשר (PBAP) אמור לעבוד.</p></details>
+  </div>
+</section>
+
+<footer class="foot">
+  <div class="wrap">
+    <p><b>דיבורית Q8</b> • גרסה __VERSION__ • <a href="https://github.com/shlomoraviv/q8-handsfree">GitHub</a></p>
+    <p class="mini">האפליקציה אינה קשורה ליצרן הטלפון Q8. השימוש באחריות המשתמש.</p>
+  </div>
+</footer>
+
+<div class="lightbox" id="lb" onclick="this.classList.remove('show')"><img alt=""></div>
+
+<script>
+  // tabs
+  document.querySelectorAll('.tab').forEach(function (t) {
+    t.addEventListener('click', function () {
+      document.querySelectorAll('.tab').forEach(function (x) { x.classList.remove('active'); });
+      document.querySelectorAll('.panel').forEach(function (x) { x.classList.remove('active'); });
+      t.classList.add('active');
+      document.getElementById(t.dataset.tab).classList.add('active');
+    });
+  });
+  // close mobile menu on navigation
+  document.querySelectorAll('nav a').forEach(function (a) {
+    a.addEventListener('click', function () { document.body.classList.remove('menu-open'); });
+  });
+  // screenshot lightbox + hide missing screenshots
+  document.querySelectorAll('.shots img').forEach(function (img) {
+    img.addEventListener('error', function () { img.closest('figure').style.display = 'none'; });
+    img.addEventListener('click', function () {
+      var lb = document.getElementById('lb');
+      lb.querySelector('img').src = img.src;
+      lb.classList.add('show');
+    });
+  });
+</script>
+</body>
+</html>

@@ -60,8 +60,17 @@ object Repo {
     }
 
     fun addLocal(e: CallEntry) {
+        if (Demo.active) return
         localHistory = (listOf(e) + localHistory).take(300)
         write("local_calls.json", callsToJson(localHistory))
+        notifyChanged()
+    }
+
+    /** In-memory sample data (used only for demo/screenshots, never saved). */
+    fun setDemo(c: List<Contact>, h: List<CallEntry>) {
+        contacts = c.sortedBy { it.name.lowercase() }
+        phoneHistory = h
+        localHistory = emptyList()
         notifyChanged()
     }
 

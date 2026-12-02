@@ -1,0 +1,7 @@
+id=q8handsfree
+name=Q8 Handsfree – דיבורית Q8
+version=v1.0
+versionCode=1
+author=q8-handsfree
+description=Enables the Bluetooth hands-free (HFP client) and PBAP client roles so call audio goes through the player, and installs Q8 Handsfree as a privileged system app.
+updateJson=https://shlomoraviv.github.io/q8-handsfree/update.json

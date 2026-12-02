@@ -53,6 +53,7 @@ class CallActivity : Activity() {
     }
 
     private fun handleIntent(i: Intent) {
+        Demo.handle(i)
         openedAt = SystemClock.elapsedRealtime()
         sawCall = false
         i.getStringExtra("dialing")?.let { dialNumber = it }
@@ -152,7 +153,7 @@ class CallActivity : Activity() {
         nameV.text = name ?: num.ifEmpty { "מספר לא מזוהה" }
         numberV.text = if (name != null) num else ""
         if (call.state == CallState.ACTIVE) {
-            if (activeSince == 0L) activeSince = SystemClock.elapsedRealtime()
+            if (activeSince == 0L) activeSince = SystemClock.elapsedRealtime() - if (Demo.active) 83_000L else 0L
         } else activeSince = 0
         stateV.text = when (call.state) {
             CallState.INCOMING -> "שיחה נכנסת"

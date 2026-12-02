@@ -4,7 +4,10 @@
 חיוג, מענה, דחייה וניתוק שיחות, זיהוי מתקשר, שיחות אחרונות ואנשי קשר.
 
 ## הורדה
-הקובץ העדכני תמיד: **[Q8Handsfree.apk](../../releases/latest/download/Q8Handsfree.apk)**
+🌐 **אתר, צילומי מסך והוראות הפעלה מלאות: https://shlomoraviv.github.io/q8-handsfree/**
+
+* האפליקציה: **[Q8Handsfree.apk](../../releases/latest/download/Q8Handsfree.apk)**
+* מודול Magisk / KernelSU (לנגן עם רוט): **[Q8Handsfree-Magisk.zip](../../releases/latest/download/Q8Handsfree-Magisk.zip)**
 
 ## הפעלה ראשונה
 1. מצמדים את הטלפון לנגן: הגדרות ← Bluetooth בנגן, בוחרים את ה-Q8 ומאשרים את הקוד בשני המכשירים.

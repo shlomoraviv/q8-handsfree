@@ -57,8 +57,26 @@ class MainActivity : Activity() {
         super.onCreate(savedInstanceState)
         window.decorView.layoutDirection = View.LAYOUT_DIRECTION_RTL
         setContentView(buildUi())
+        if (applyDemo(intent)) return
         showPage(0)
         requestPerms()
+    }
+
+    override fun onNewIntent(intent: Intent?) {
+        super.onNewIntent(intent)
+        applyDemo(intent)
+    }
+
+    private fun applyDemo(i: Intent?): Boolean {
+        if (!Demo.handle(i)) return false
+        number.setLength(0)
+        i?.getStringExtra("number")?.let { number.append(it) }
+        updateNumber()
+        showPage(i?.getIntExtra("page", 0) ?: 0)
+        if (i?.getStringExtra("call") != null) {
+            startActivity(Intent(this, CallActivity::class.java).putExtras(i))
+        }
+        return true
     }
 
     override fun onResume() {
@@ -68,7 +86,7 @@ class MainActivity : Activity() {
         refreshStatus()
         refreshLists()
         if (currentPage == 3) buildSettings()
-        if (hasBt()) HandsfreeService.start(this)
+        if (hasBt() && !Demo.active) HandsfreeService.start(this)
     }
 
     override fun onPause() {
@@ -424,6 +442,7 @@ class MainActivity : Activity() {
     }
 
     private fun deviceLabel(): String? {
+        if (Demo.active) return "Q8"
         val addr = Prefs.deviceAddress ?: return null
         return try {
             val d = getSystemService(BluetoothManager::class.java).adapter.getRemoteDevice(addr)
